@@ -113,8 +113,95 @@ function CtfArt() {
   );
 }
 
+function ScamwallArt() {
+  return (
+    <svg viewBox="0 0 400 340" role="img" aria-label="A consent gate between on-device checking and the cloud, with a counter of cloud requests at zero">
+      <rect x="16" y="30" width="150" height="260" rx="14" className="art-panel" />
+      <text x="91" y="58" textAnchor="middle" className="art-text">
+        On device
+      </text>
+      {['Rules', 'Gemini Nano', 'Verdict by code'].map((label, i) => (
+        <g key={label}>
+          <rect x="30" y={80 + i * 56} width="122" height="40" rx="10" className="art-chip" />
+          <text x="91" y={105 + i * 56} textAnchor="middle" className="art-small">
+            {label}
+          </text>
+        </g>
+      ))}
+
+      <line x1="166" y1="160" x2="186" y2="160" className="art-line" />
+      <line x1="214" y1="160" x2="234" y2="160" className="art-line art-dash" />
+      <line x1="200" y1="50" x2="200" y2="270" className="art-gate" />
+      <rect x="186" y="150" width="28" height="22" rx="4" className="art-dot" />
+      <path d="M191 150 v-8 a9 9 0 0 1 18 0 v8" className="art-shackle" />
+      <text x="200" y="318" textAnchor="middle" className="art-text">
+        You open the gate
+      </text>
+
+      <rect x="234" y="30" width="150" height="260" rx="14" className="art-panel art-dash" />
+      <text x="309" y="58" textAnchor="middle" className="art-text">
+        Cloud
+      </text>
+      <rect x="248" y="80" width="122" height="40" rx="10" className="art-chip" />
+      <text x="309" y="105" textAnchor="middle" className="art-small">
+        Redacted text
+      </text>
+      <rect x="248" y="136" width="122" height="40" rx="10" className="art-chip" />
+      <text x="309" y="161" textAnchor="middle" className="art-small">
+        Gemini
+      </text>
+      <text x="309" y="214" textAnchor="middle" className="art-text">
+        Requests sent
+      </text>
+      <text x="309" y="262" textAnchor="middle" className="art-big">
+        0
+      </text>
+    </svg>
+  );
+}
+
+function AideArt() {
+  return (
+    <svg viewBox="0 0 400 340" role="img" aria-label="A phone showing a class-ended notification with Present, Bunked and Cancelled, and an attendance bar with a 75 percent mark">
+      <rect x="110" y="10" width="180" height="320" rx="28" className="art-panel" />
+      <rect x="180" y="22" width="40" height="6" rx="3" className="art-dot-soft" />
+      <rect x="124" y="46" width="152" height="156" rx="14" className="art-card" />
+      <text x="138" y="72" className="art-small art-strong">
+        Attendance
+      </text>
+      <text x="138" y="90" className="art-tiny">
+        Class just ended
+      </text>
+      <rect x="138" y="102" width="124" height="26" rx="13" className="art-chip-fill" />
+      <text x="200" y="120" textAnchor="middle" className="art-chip-text-dark">
+        Present
+      </text>
+      <rect x="138" y="134" width="124" height="26" rx="13" className="art-chip" />
+      <text x="200" y="152" textAnchor="middle" className="art-chip-text">
+        Bunked
+      </text>
+      <rect x="138" y="166" width="124" height="26" rx="13" className="art-chip" />
+      <text x="200" y="184" textAnchor="middle" className="art-chip-text">
+        Cancelled
+      </text>
+
+      <rect x="124" y="222" width="152" height="8" rx="4" className="art-bar" />
+      <rect x="124" y="222" width="125" height="8" rx="4" className="art-bar-fill" />
+      <line x1="238" y1="212" x2="238" y2="240" className="art-mark" />
+      <text x="238" y="258" textAnchor="middle" className="art-tiny">
+        75% rule
+      </text>
+      <text x="124" y="292" className="art-tiny">
+        Classes you can still skip
+      </text>
+    </svg>
+  );
+}
+
 export function ProjectArt({ kind }: { kind: ArtKind }) {
   if (kind === 'novus') return <NovusArt />;
+  if (kind === 'scamwall') return <ScamwallArt />;
+  if (kind === 'aide') return <AideArt />;
   if (kind === 'bot') return <BotArt />;
   if (kind === 'ctf') return <CtfArt />;
   return null;

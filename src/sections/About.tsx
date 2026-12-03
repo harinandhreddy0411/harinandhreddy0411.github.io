@@ -3,7 +3,7 @@ import { Reveal } from '../components/Reveal';
 const stats = [
   { value: '9.01', label: 'CGPA out of 10' },
   { value: '3', label: 'Kyverno pull requests' },
-  { value: '5', label: 'featured builds below' },
+  { value: '8', label: 'featured builds below' },
 ];
 
 export function About() {

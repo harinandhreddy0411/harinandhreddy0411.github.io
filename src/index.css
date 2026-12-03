@@ -579,6 +579,77 @@ mark {
   text-transform: uppercase;
 }
 
+.art-small {
+  fill: #cfc9bc;
+  font-family: var(--body);
+  font-size: 13px;
+}
+
+.art-strong {
+  fill: var(--ivory);
+  font-weight: 700;
+}
+
+.art-tiny {
+  fill: var(--muted);
+  font-family: var(--body);
+  font-size: 11px;
+}
+
+.art-big {
+  fill: var(--accent);
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 44px;
+}
+
+.art-dash {
+  stroke-dasharray: 5 5;
+}
+
+.art-gate {
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
+.art-shackle {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.art-card {
+  fill: var(--surface-2);
+  stroke: var(--line);
+}
+
+.art-chip-fill {
+  fill: var(--accent);
+}
+
+.art-chip-text-dark {
+  fill: #101215;
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.art-bar {
+  fill: rgba(239, 232, 218, 0.14);
+}
+
+.art-bar-fill {
+  fill: var(--accent);
+}
+
+.art-mark {
+  stroke: var(--ivory);
+  stroke-width: 2;
+}
+
 .project-kicker {
   font-size: 0.78rem;
   letter-spacing: 0.16em;

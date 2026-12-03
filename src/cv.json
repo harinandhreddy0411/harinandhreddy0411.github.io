@@ -36,27 +36,35 @@
   "projects": [
     {
       "title": "Alumni Mentorship Matcher",
-      "detail": "Full-stack platform connecting students with alumni mentors. Matching and integrity rules live in MySQL: 13 tables in BCNF, 14 triggers, 11 stored procedures, 5 views and a match-score function. Node.js, Express, MySQL; deployed on GitHub Pages, Render and Aiven."
+      "detail": "Platform connecting students with alumni mentors; matching and integrity rules live in MySQL (13 tables in BCNF, 14 triggers, 11 stored procedures, 5 views, a match-score function). Node.js, Express, MySQL; GitHub Pages, Render, Aiven."
     },
     {
       "title": "Travel Companion",
-      "detail": "Trip planner in Next.js and TypeScript. Gemini nominates places, Geoapify verifies them, and every itinerary rule is validated in code with up to three retries. Leaflet map, Zod validation, deployed on Vercel."
+      "detail": "Next.js and TypeScript trip planner: Gemini nominates places, Geoapify verifies them, and every itinerary rule is validated in code with up to three retries. Leaflet map, Zod, Vercel."
+    },
+    {
+      "title": "Scamwall",
+      "detail": "Consent-first scam checker built for #BuildHybridAI 2026 on Firebase AI Logic. Checks messages on-device with Gemini Nano, decides the verdict in code with highlighted evidence, and sends redacted text to the cloud only after an explicit click."
+    },
+    {
+      "title": "SpeakOut",
+      "detail": "Voice assistant for cards, bills and EMIs in English, Hinglish, Hindi and Telugu, with confirm-before-pay, in-memory statement PDF parsing and large-print export. Python, FastAPI, SQLite, Docker; 147 tests."
     },
     {
       "title": "Novus AI Interview Simulator",
-      "detail": "Mock-interview app with adaptive question selection across four role banks, scored on correctness, communication and composure. Supabase auth and storage with row-level security, a Gemini proxy in an Edge Function, and on-device face analysis with TensorFlow.js."
+      "detail": "Adaptive mock interviews scored on correctness, communication and composure. Supabase auth with row-level security, a Gemini proxy in an Edge Function, on-device face analysis with TensorFlow.js."
+    },
+    {
+      "title": "Aide",
+      "detail": "Personal Android app (Java, Material 3, SQLite) for timetable, per-class attendance against the 75% rule, and task reminders, with optional Gemini planning."
     },
     {
       "title": "Mentor assignment bot",
-      "detail": "Python and discord.py bot for the biOs Pentest Club that assigns recruits to mentors, with persistent JSON state and startup catch-up."
+      "detail": "Python and discord.py bot for the biOs Pentest Club that assigns recruits to mentors, with persistent state and startup catch-up."
     },
     {
       "title": "Android CTF challenges",
       "detail": "Designed three Android reverse-engineering challenges (one easy, two medium) for a CTF."
-    },
-    {
-      "title": "Mobile Application Vulnerability Analysis",
-      "detail": "Android pentest project using jadx, apktool and ADB."
     }
   ],
   "skills": [
@@ -66,11 +74,15 @@
     },
     {
       "label": "Web and data",
-      "items": "React, Next.js, Node.js, Express, MySQL, Supabase, Tailwind CSS, REST APIs"
+      "items": "React, Next.js, Node.js, Express, FastAPI, MySQL, SQLite, Supabase, Firebase, Tailwind CSS"
+    },
+    {
+      "label": "AI tooling",
+      "items": "Gemini API, Firebase AI Logic, Gemini Nano (on-device), TensorFlow.js"
     },
     {
       "label": "Tools and cloud",
-      "items": "Git and GitHub, Linux, Vercel, Render, Kyverno (Kubernetes policy)"
+      "items": "Git and GitHub, Docker, Linux, Vercel, Render, Kyverno (Kubernetes policy)"
     },
     {
       "label": "Security",

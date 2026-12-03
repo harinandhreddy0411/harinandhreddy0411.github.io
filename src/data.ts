@@ -18,7 +18,7 @@ export const navLinks = [
   { id: 'contact', label: 'Contact' },
 ] as const;
 
-export type ArtKind = 'alumni' | 'travel' | 'novus' | 'bot' | 'ctf';
+export type ArtKind = 'alumni' | 'travel' | 'scamwall' | 'speakout' | 'novus' | 'aide' | 'bot' | 'ctf';
 
 export interface ProjectLink {
   label: string;
@@ -36,7 +36,7 @@ export interface Project {
   stack: string[];
   links: ProjectLink[];
   note?: string;
-  image?: { src: string; alt: string; url: string };
+  image?: { src: string; alt: string; url: string; width: number; height: number };
 }
 
 export const projects: Project[] = [
@@ -63,6 +63,8 @@ export const projects: Project[] = [
       src: './projects/alumni.jpg',
       alt: 'Landing page of the Alumni Mentorship Matcher',
       url: 'harinandhreddy0411.github.io/alumni-mentorship-matcher',
+      width: 1366,
+      height: 820,
     },
   },
   {
@@ -87,6 +89,57 @@ export const projects: Project[] = [
       src: './projects/travel.jpg',
       alt: 'A generated Hyderabad itinerary with a route map',
       url: 'travel-companion-seven-gold.vercel.app',
+      width: 1400,
+      height: 780,
+    },
+  },
+  {
+    id: 'scamwall',
+    art: 'scamwall',
+    accent: '#fb923c',
+    kind: 'Hybrid AI, consent-first',
+    title: 'Scamwall',
+    pitch:
+      'Paste a message you are unsure about and Scamwall checks it on your device and shows exactly why. Your text only goes to a cloud model after you read the redacted copy and open the gate yourself.',
+    highlights: [
+      'Built for the #BuildHybridAI 2026 hackathon on Firebase AI Logic. It pins the on-device and cloud models to separate modes, so nothing can fall back to the cloud silently, and every request is counted on screen.',
+      'The verdict is decided by code, not by the AI. Rules mark each red flag as an exact piece of your text, and the AI can only add doubt, never make a message red.',
+      'A rule treats text written to instruct an AI reader as a red flag in itself, and 24 prompt-injection cases are in the test harness.',
+      'Results are reported honestly: 61 self-written messages, none of the scams shown as clear, and about 45% of the legitimate ones still ending at "Verify first". The README says this is not an accuracy benchmark.',
+    ],
+    stack: ['JavaScript', 'Vite', 'Firebase AI Logic', 'Gemini Nano', 'Gemini', 'App Check', 'Remote Config', 'Firebase Hosting'],
+    links: [
+      { label: 'Live app', href: 'https://scamwall-hybrid.web.app' },
+      { label: 'Source', href: 'https://github.com/harinandhreddy0411/scamwall' },
+    ],
+    note: 'Best in desktop Chrome 139 or newer. The first on-device check takes about 20 seconds while the model wakes up.',
+  },
+  {
+    id: 'speakout',
+    art: 'speakout',
+    accent: '#38bdf8',
+    kind: 'Voice assistant',
+    title: 'SpeakOut',
+    pitch:
+      'Ask about your credit cards, bills and EMIs by voice in English, Hinglish, Hindi or Telugu. It reads the answer back and hands a payment to your UPI app only after you confirm.',
+    highlights: [
+      'Understanding is rule-based, with no AI model and no keys. If two EMIs match a question it asks which one instead of guessing, and spoken Indian numbers such as "dedh lakh" are parsed exactly.',
+      'Only an exact "Confirm pay" starts a payment hand-off, and any negation cancels it. Money is stored as integer paise from the screen to the UPI link.',
+      'Unlocks an encrypted bank statement PDF in memory, reads its bills and EMIs, and prints a 22 pt large-print copy.',
+      'Every browser gets its own private ledger that is deleted after 30 minutes of inactivity. 147 automated tests pass, and the README spells out what is real and what is a demo.',
+    ],
+    stack: ['Python', 'FastAPI', 'SQLite', 'pikepdf', 'pdfplumber', 'ReportLab', 'edge-tts', 'Docker', 'Render'],
+    links: [
+      { label: 'Live demo', href: 'https://speakout-voice-companion.onrender.com' },
+      { label: 'Source', href: 'https://github.com/harinandhreddy0411/speakout' },
+    ],
+    note: 'A hackathon prototype: payments are a demo and the sample data is fictional. Free hosting means the first load can take about 50 seconds.',
+    image: {
+      src: './projects/speakout.jpg',
+      alt: 'SpeakOut answering which bills are due this week',
+      url: 'speakout-voice-companion.onrender.com',
+      width: 1280,
+      height: 780,
     },
   },
   {
@@ -105,6 +158,24 @@ export const projects: Project[] = [
     ],
     stack: ['JavaScript', 'Supabase', 'Gemini', 'TensorFlow.js', 'MediaPipe', 'Chart.js', 'Piston'],
     links: [{ label: 'Source', href: 'https://github.com/harinandhreddy0411/Novus-AI-Interview-Simulator' }],
+  },
+  {
+    id: 'aide',
+    art: 'aide',
+    accent: '#f472b6',
+    kind: 'Android app',
+    title: 'Aide',
+    pitch:
+      'A personal Android app that runs my college day: timetable, attendance against the 75% rule and task reminders. It is built for one user on one phone, so it has no accounts and no backend.',
+    highlights: [
+      'After each class a notification asks Present, Bunked or Cancelled. Aide then shows each subject\'s percentage and how many classes you can still skip, or must attend, to stay at 75%.',
+      'The timetable keeps labs apart from theory, asks about holidays the evening before, and loads a whole new semester from a single JSON file.',
+      'Tasks take plain-language quick add, with optional Gemini planning using your own API key, which is stored encrypted with the Android Keystore. Home-screen widgets show what is next.',
+      'Everything lives in a local SQLite database on the phone. The UI is flat and Instagram-inspired, with light and dark mode.',
+    ],
+    stack: ['Java', 'XML', 'Material 3', 'SQLite', 'Android Keystore', 'Gemini API', 'GitHub Actions'],
+    links: [{ label: 'Source', href: 'https://github.com/harinandhreddy0411/Aide' }],
+    note: 'Native Android, minSdk 26. Releases are built through a GitHub Actions pipeline.',
   },
   {
     id: 'bot',
@@ -223,8 +294,8 @@ export const beyondClass = [
 export const skillGroups = [
   { badge: 'Co', label: 'Languages', items: ['Java', 'Python', 'C++', 'JavaScript', 'TypeScript', 'Go', 'SQL', 'HTML and CSS'] },
   { badge: 'Fe', label: 'Frontend', items: ['React', 'Next.js', 'Tailwind CSS', 'Vite', 'Leaflet', 'Chart.js'] },
-  { badge: 'Be', label: 'Backend and data', items: ['Node.js', 'Express', 'MySQL', 'Supabase', 'REST APIs', 'Zod'] },
-  { badge: 'Ai', label: 'AI and ML tooling', items: ['Gemini API', 'TensorFlow.js', 'MediaPipe'] },
-  { badge: 'Cl', label: 'Cloud and delivery', items: ['Kubernetes policy with Kyverno', 'Git and GitHub', 'Linux', 'Vercel', 'Render', 'GitHub Pages'] },
-  { badge: 'Se', label: 'Security', items: ['Android reverse engineering', 'jadx', 'apktool', 'ADB', 'CTF design'] },
+  { badge: 'Be', label: 'Backend and data', items: ['Node.js', 'Express', 'FastAPI', 'MySQL', 'SQLite', 'Supabase', 'Firebase', 'REST APIs', 'Zod'] },
+  { badge: 'Ai', label: 'AI and ML tooling', items: ['Gemini API', 'Firebase AI Logic', 'Gemini Nano (on-device)', 'TensorFlow.js', 'MediaPipe'] },
+  { badge: 'Cl', label: 'Cloud and delivery', items: ['Kubernetes policy with Kyverno', 'Git and GitHub', 'Docker', 'Linux', 'Vercel', 'Render', 'Firebase Hosting', 'GitHub Pages'] },
+  { badge: 'Se', label: 'Security', items: ['Android reverse engineering', 'Android apps (Java, Material 3)', 'jadx', 'apktool', 'ADB', 'CTF design'] },
 ];

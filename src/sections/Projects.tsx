@@ -18,7 +18,13 @@ function Visual({ project }: { project: Project }) {
           <i />
           <span>{project.image.url}</span>
         </div>
-        <img src={project.image.src} alt={project.image.alt} loading="lazy" width="1400" height="780" />
+        <img
+          src={project.image.src}
+          alt={project.image.alt}
+          loading="lazy"
+          width={project.image.width}
+          height={project.image.height}
+        />
       </div>
     );
   }
