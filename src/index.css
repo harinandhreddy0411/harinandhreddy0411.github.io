@@ -1062,9 +1062,11 @@ mark {
 }
 
 .sign-off {
-  margin-top: clamp(40px, 7vw, 80px);
+  margin-top: clamp(24px, 4vw, 48px);
+  min-height: clamp(240px, 34vh, 340px);
   display: flex;
   justify-content: flex-end;
+  align-items: flex-end;
 }
 
 .signature {

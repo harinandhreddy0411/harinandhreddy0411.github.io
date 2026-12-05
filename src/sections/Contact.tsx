@@ -6,7 +6,7 @@ import { navLinks, profile } from '../data';
 
 export function Contact() {
   const signRef = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({ target: signRef, offset: ['start 0.95', 'start 0.45'] });
+  const { scrollYProgress } = useScroll({ target: signRef, offset: ['start end', 'end end'] });
 
   return (
     <section id="contact" className="section contact">
