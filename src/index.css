@@ -745,13 +745,21 @@ mark {
 }
 
 .oss {
-  --accent: #5b8def;
-  padding: clamp(24px, 4vw, 48px);
-  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
-  border-radius: 20px;
-  background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 9%, var(--surface)), var(--surface) 60%);
+  --accent: #9aa3b2;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
   display: grid;
-  gap: 32px;
+  gap: 24px;
+}
+
+.oss .project-title {
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+}
+
+.oss .project-kicker span {
+  color: var(--muted);
 }
 
 .oss-head {

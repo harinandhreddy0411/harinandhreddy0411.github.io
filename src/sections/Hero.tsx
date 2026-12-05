@@ -28,7 +28,7 @@ export function Hero() {
   return (
     <section id="top" className="hero">
       <div className="wrap hero-grid">
-        <p className="eyebrow">B.Tech CSE · Amrita Amritapuri · Kyverno contributor</p>
+        <p className="eyebrow">B.Tech CSE · Amrita Amritapuri</p>
 
         <h1 className="name" aria-label={`${profile.firstName} ${profile.lastName}`}>
           <NameLine text={profile.firstName} baseDelay={150} className="name-first" />
@@ -38,7 +38,8 @@ export function Hero() {
         <div className="hero-foot">
           <p className="hero-intro">
             I build things where the rules are enforced by the system, not by hope: a database that refuses bad data, a
-            planner that can only pick verified places, and policy fixes that merge into Kyverno.
+            trip planner that can only pick verified places, and a scam checker that keeps your text on your device until you
+            say so.
           </p>
           <div className="hero-actions">
             <a className="btn btn-primary" href="#projects">

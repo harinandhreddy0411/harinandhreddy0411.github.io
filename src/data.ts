@@ -184,7 +184,7 @@ export const projects: Project[] = [
     kind: 'Community tooling',
     title: 'Mentor assignment bot',
     pitch:
-      'A Discord bot for the biOs Pentest Club that assigns new recruits to mentors the moment they join, fairly and without anyone running a script.',
+      'A Discord bot I built for the biOs Pentest Club that assigns new recruits to mentors the moment they join, fairly and without anyone running a script.',
     highlights: [
       'Recruits are divided equally among the ten second-year mentors first, and any remainder goes to the five third-year mentors.',
       'State is kept in JSON on disk, and the bot catches up on anyone it missed at startup.',
@@ -285,7 +285,7 @@ export const coursework = [
 ];
 
 export const beyondClass = [
-  { title: 'biOs Pentest Club', detail: 'Active member' },
+  { title: 'biOs Pentest Club', detail: 'Former member' },
   { title: 'ACM Student Chapter', detail: 'Former member for about six months; completed the ACM Bridge Course on programming fundamentals' },
   { title: 'College hockey team', detail: 'Played in inter- and intra-college tournaments' },
   { title: 'Amrita Annual Sports Meet 2026', detail: 'Participant' },
@@ -296,6 +296,6 @@ export const skillGroups = [
   { badge: 'Fe', label: 'Frontend', items: ['React', 'Next.js', 'Tailwind CSS', 'Vite', 'Leaflet', 'Chart.js'] },
   { badge: 'Be', label: 'Backend and data', items: ['Node.js', 'Express', 'FastAPI', 'MySQL', 'SQLite', 'Supabase', 'Firebase', 'REST APIs', 'Zod'] },
   { badge: 'Ai', label: 'AI and ML tooling', items: ['Gemini API', 'Firebase AI Logic', 'Gemini Nano (on-device)', 'TensorFlow.js', 'MediaPipe'] },
-  { badge: 'Cl', label: 'Cloud and delivery', items: ['Kubernetes policy with Kyverno', 'Git and GitHub', 'Docker', 'Linux', 'Vercel', 'Render', 'Firebase Hosting', 'GitHub Pages'] },
+  { badge: 'Cl', label: 'Cloud and delivery', items: ['Git and GitHub', 'Docker', 'Linux', 'Vercel', 'Render', 'Firebase Hosting', 'GitHub Pages', 'Kubernetes policy with Kyverno'] },
   { badge: 'Se', label: 'Security', items: ['Android reverse engineering', 'Android apps (Java, Material 3)', 'jadx', 'apktool', 'ADB', 'CTF design'] },
 ];

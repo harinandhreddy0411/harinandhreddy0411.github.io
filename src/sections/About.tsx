@@ -2,7 +2,7 @@ import { Reveal } from '../components/Reveal';
 
 const stats = [
   { value: '9.01', label: 'CGPA out of 10' },
-  { value: '3', label: 'Kyverno pull requests' },
+  { value: '4', label: 'live demos you can open' },
   { value: '8', label: 'featured builds below' },
 ];
 
@@ -13,7 +13,7 @@ export function About() {
         <Reveal>
           <p className="label">About me</p>
           <h2 className="h2">
-            A first-year student who ships <em>real</em> things.
+            A CS student who ships <em>real</em> things.
           </h2>
         </Reveal>
 
@@ -28,9 +28,8 @@ export function About() {
             model that is only allowed to choose from places a map service has verified.
           </p>
           <p>
-            Outside coursework I contribute to <mark>Kyverno</mark>, a CNCF Kubernetes policy engine, where reviewers have
-            taught me more about testing and scoping a change than any lecture. I also write Android reverse-engineering
-            challenges with the biOs Pentest Club, and I play hockey for the college team.
+            Outside coursework I have written Android reverse-engineering challenges for a CTF, built a Discord bot for the
+            biOs Pentest Club (which I have since left), and I play hockey for the college team.
           </p>
 
           <dl className="stats">

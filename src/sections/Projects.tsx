@@ -84,7 +84,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
 function OpenSource() {
   return (
     <Reveal>
-      <article className="oss" style={{ '--accent': '#5b8def' } as CSSProperties}>
+      <article className="oss" style={{ '--accent': '#9aa3b2' } as CSSProperties}>
         <div className="oss-head">
           <p className="project-kicker">
             <span>{pad(projects.length)}</span> Open source

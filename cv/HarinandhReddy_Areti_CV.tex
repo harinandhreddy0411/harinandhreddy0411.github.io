@@ -1,0 +1,157 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.59in}
+\addtolength{\evensidemargin}{-0.59in}
+\addtolength{\textwidth}{1.18in}
+\addtolength{\topmargin}{-0.75in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{\vspace{-4pt}\bfseries\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\newcommand{\icon}[1]{\raisebox{-0.2ex}{\includegraphics[height=1.9ex]{#1}}}
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{#2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.46in, label=$\bullet$, labelsep=0.5em]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+  {\scshape \Huge Harinandh Reddy Areti} \\ \vspace{1pt}
+  Amrita Vishwa Vidyapeetham, Amritapuri \\ \vspace{3pt}
+  \small
+  \icon{icons/phone}~9347198162 \hspace{1.5em}
+  \icon{icons/envelope}~\underline{\href{mailto:harinandhreddy@gmail.com}{harinandhreddy@gmail.com}} \hspace{1.5em}
+  \icon{icons/linkedin}~\underline{\href{https://linkedin.com/in/harinandhreddy}{linkedin.com/in/harinandhreddy}} \hspace{1.5em}
+  \icon{icons/github}~\underline{\href{https://github.com/harinandhreddy0411}{github.com/harinandhreddy0411}}
+  \vspace{-6pt}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Amrita Vishwa Vidyapeetham, Amritapuri}{2025 -- 2029}
+      {B.Tech in Computer Science and Engineering}{CGPA: 9.01/10}
+    \resumeSubheading
+      {Sri Chaitanya Junior College}{2023 -- 2025}
+      {Class XII}{Percentage: 97.4\%}
+    \resumeSubheading
+      {St. Peter's School}{2023}
+      {Class X, CBSE}{Percentage: 96.4\%}
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Alumni Mentorship Matcher} $|$ \emph{Node.js, Express, MySQL}}{Aug 2026 -- Nov 2026}
+      \resumeItemListStart
+        \resumeItem{Platform connecting students with alumni mentors; matching and integrity rules live in MySQL: 13 tables in BCNF, 14 triggers, 11 stored procedures, 5 views and a match-score function. Deployed on GitHub Pages, Render and Aiven.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Travel Companion} $|$ \emph{Next.js, TypeScript, Gemini, Leaflet}}{Oct 2026 -- Nov 2026}
+      \resumeItemListStart
+        \resumeItem{Trip planner where Gemini nominates places, Geoapify verifies them, and every itinerary rule is validated in code with up to three retries. Zod-validated, deployed on Vercel.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Scamwall} $|$ \emph{Firebase AI Logic, Gemini Nano}}{Nov 2026}
+      \resumeItemListStart
+        \resumeItem{Consent-first scam checker built for \#BuildHybridAI 2026. Checks messages on-device, decides the verdict in code with highlighted evidence, and sends redacted text to the cloud only after an explicit click.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{SpeakOut} $|$ \emph{Python, FastAPI, SQLite, Docker}}{Nov 2026 -- Dec 2026}
+      \resumeItemListStart
+        \resumeItem{Voice assistant for cards, bills and EMIs in English, Hinglish, Hindi and Telugu, with confirm-before-pay, in-memory statement PDF parsing and large-print export; 147 tests.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Novus AI Interview Simulator} $|$ \emph{Supabase, Gemini, TensorFlow.js}}{Jun 2026 -- Aug 2026}
+      \resumeItemListStart
+        \resumeItem{Adaptive mock interviews scored on correctness, communication and composure; Supabase auth with row-level security, a Gemini proxy in an Edge Function, and on-device face analysis.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Aide} $|$ \emph{Java, Material 3, SQLite}}{Oct 2026 -- Dec 2026}
+      \resumeItemListStart
+        \resumeItem{Personal Android app for timetable, per-class attendance against the 75\% rule, and task reminders, with optional Gemini planning.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Mentor Assignment Bot} $|$ \emph{Python, discord.py}}{2026}
+      \resumeItemListStart
+        \resumeItem{Built for the biOs Pentest Club: assigns recruits to mentors, with persistent state and startup catch-up.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Android CTF Challenges} $|$ \emph{Android, jadx, apktool}}{2026}
+      \resumeItemListStart
+        \resumeItem{Designed three Android reverse-engineering challenges (one easy, two medium) for a CTF.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, C++, JavaScript, TypeScript, Go, SQL, HTML/CSS} \\
+     \textbf{Web and Data}{: React, Next.js, Node.js, Express, FastAPI, MySQL, SQLite, Supabase, Firebase, Tailwind CSS} \\
+     \textbf{AI Tooling}{: Gemini API, Firebase AI Logic, Gemini Nano (on-device), TensorFlow.js} \\
+     \textbf{Tools and Cloud}{: Git/GitHub, Docker, Linux, Vercel, Render, Kyverno (Kubernetes policy)} \\
+     \textbf{Security}{: Android reverse engineering, jadx, apktool, ADB} \\
+     \textbf{Coursework}{: Object-Oriented Programming (Java), DBMS and SQL, Data Structures and Algorithms, Discrete Mathematics}
+    }}
+ \end{itemize}
+
+\section{Open Source Contributions}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Kyverno (Cloud Native Computing Foundation)} $|$ \emph{Open Source Contributor (Go)}}{2026}
+      \resumeItemListStart
+        \resumeItem{\textbf{Merged} PR \#1496 (\texttt{kyverno/policies}) --- corrected CEL evaluation logic for strict seccomp inheritance, resolving a behavior mismatch in ClusterPolicy-to-CEL transformation.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Extracurricular \& Memberships}
+ \resumeItemListStart
+    \resumeItem{Former member, biOs Pentest Club --- reverse engineering and Android security research.}
+    \resumeItem{Former member, ACM Student Chapter, Amritapuri (about six months) --- completed the Bridge Course on programming fundamentals.}
+    \resumeItem{Represented the college hockey team in inter- and intra-college tournaments; participant, Amrita Annual Sports Meet 2026.}
+ \resumeItemListEnd
+
+\end{document}

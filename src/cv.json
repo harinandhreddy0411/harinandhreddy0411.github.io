@@ -1,6 +1,6 @@
 {
   "name": "HarinandhReddy Areti",
-  "headline": "B.Tech Computer Science student and open-source contributor",
+  "headline": "B.Tech Computer Science student",
   "contact": {
     "email": "harinandhreddy@gmail.com",
     "github": "github.com/harinandhreddy0411",
@@ -24,7 +24,7 @@
     }
   ],
   "openSource": {
-    "title": "Kyverno (CNCF)",
+    "title": "Open source: Kyverno (CNCF)",
     "points": [
       "Merged a fix for strict seccomp inheritance in a CEL policy (kyverno/policies #1496).",
       "Opened a pull request for a JMESPath missing-key crash (kyverno/kyverno #16259): a scoped logical-OR evaluator, recursive for nested expressions, backed by 11 test cases. Reworked through three rounds of maintainer review.",
@@ -60,7 +60,7 @@
     },
     {
       "title": "Mentor assignment bot",
-      "detail": "Python and discord.py bot for the biOs Pentest Club that assigns recruits to mentors, with persistent state and startup catch-up."
+      "detail": "Python and discord.py bot I built for the biOs Pentest Club that assigns recruits to mentors, with persistent state and startup catch-up."
     },
     {
       "title": "Android CTF challenges",
@@ -82,7 +82,7 @@
     },
     {
       "label": "Tools and cloud",
-      "items": "Git and GitHub, Docker, Linux, Vercel, Render, Kyverno (Kubernetes policy)"
+      "items": "Git and GitHub, Docker, Linux, Vercel, Render, Kubernetes policy with Kyverno"
     },
     {
       "label": "Security",
@@ -91,7 +91,7 @@
   ],
   "coursework": "Object-Oriented Programming (Java), DBMS and SQL, Data Structures and Algorithms, Programming in Python, Programming in C++, Discrete Mathematics",
   "activities": [
-    "Active member, biOs Pentest Club.",
+    "Former member, biOs Pentest Club.",
     "Former member, ACM Student Chapter (about six months); completed ACM's Bridge Course on programming fundamentals.",
     "Represented the college hockey team in inter- and intra-college tournaments.",
     "Participant, Amrita Annual Sports Meet 2026."
