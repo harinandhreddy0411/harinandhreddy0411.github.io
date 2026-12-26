@@ -198,10 +198,55 @@ function AideArt() {
   );
 }
 
+function RailwayArt() {
+  return (
+    <svg viewBox="0 0 400 340" role="img" aria-label="A class diagram: an abstract Person inherited by Passenger and Admin, and a Train composed of Tickets">
+      <rect x="130" y="24" width="140" height="54" rx="10" className="art-card" />
+      <text x="200" y="45" textAnchor="middle" className="art-tiny">
+        abstract
+      </text>
+      <text x="200" y="66" textAnchor="middle" className="art-small art-strong">
+        Person
+      </text>
+
+      <polygon points="200,78 191,93 209,93" className="art-ring-dot" />
+      <line x1="200" y1="93" x2="200" y2="112" className="art-gate" />
+      <line x1="95" y1="112" x2="305" y2="112" className="art-gate" />
+      <line x1="95" y1="112" x2="95" y2="136" className="art-gate" />
+      <line x1="305" y1="112" x2="305" y2="136" className="art-gate" />
+
+      <rect x="30" y="136" width="130" height="46" rx="10" className="art-card" />
+      <text x="95" y="164" textAnchor="middle" className="art-small art-strong">
+        Passenger
+      </text>
+      <rect x="240" y="136" width="130" height="46" rx="10" className="art-card" />
+      <text x="305" y="164" textAnchor="middle" className="art-small art-strong">
+        Admin
+      </text>
+
+      <rect x="30" y="236" width="130" height="46" rx="10" className="art-card" />
+      <text x="95" y="264" textAnchor="middle" className="art-small art-strong">
+        Train
+      </text>
+      <rect x="240" y="236" width="130" height="46" rx="10" className="art-card" />
+      <text x="305" y="264" textAnchor="middle" className="art-small art-strong">
+        Ticket
+      </text>
+      <line x1="176" y1="259" x2="240" y2="259" className="art-gate" />
+      <polygon points="160,259 168,253 176,259 168,265" className="art-dot" />
+
+      <text x="200" y="316" textAnchor="middle" className="art-tiny">
+        Inheritance above, composition below
+      </text>
+    </svg>
+  );
+}
+
 export function ProjectArt({ kind }: { kind: ArtKind }) {
   if (kind === 'novus') return <NovusArt />;
   if (kind === 'scamwall') return <ScamwallArt />;
   if (kind === 'aide') return <AideArt />;
+  if (kind === 'railway') return <RailwayArt />;
   if (kind === 'bot') return <BotArt />;
   if (kind === 'ctf') return <CtfArt />;
   return null;

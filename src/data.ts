@@ -18,7 +18,7 @@ export const navLinks = [
   { id: 'contact', label: 'Contact' },
 ] as const;
 
-export type ArtKind = 'alumni' | 'travel' | 'scamwall' | 'speakout' | 'novus' | 'aide' | 'bot' | 'ctf';
+export type ArtKind = 'alumni' | 'travel' | 'scamwall' | 'speakout' | 'railway' | 'novus' | 'aide' | 'bot' | 'ctf';
 
 export interface ProjectLink {
   label: string;
@@ -141,6 +141,24 @@ export const projects: Project[] = [
       width: 1280,
       height: 780,
     },
+  },
+  {
+    id: 'railway',
+    art: 'railway',
+    accent: '#2dd4bf',
+    kind: 'Object-oriented design',
+    title: 'Railway Reservation System',
+    pitch:
+      'A menu-driven Java console app where passengers search trains, pick a seat from a seat map, book and cancel tickets, and admins manage trains. It was built to apply object-oriented design to a real system, and everything it saves survives a restart.',
+    highlights: [
+      'An abstract Person is the base of Passenger and Admin, so login and contact details are written once. Train composes the tickets booked on it, and each Passenger keeps references to their own tickets.',
+      'All business rules sit in one class, RailwaySystem: a seat can be booked once per train per journey date, a ticket can be cancelled only by its owner, once, and before departure, and a train with upcoming bookings cannot be deleted.',
+      'Seat availability is derived from confirmed tickets, so there is one source of truth and a cancellation frees the seat by itself. Each ticket stores the train details as they were at booking time.',
+      'Passwords are stored as salted PBKDF2 hashes, every rule violation is a custom checked exception, and 61 tests run with no extra libraries. Class, sequence and use-case diagrams are in the repository.',
+    ],
+    stack: ['Java', 'OOP', 'Java Collections', 'java.time', 'UML', 'File storage'],
+    links: [{ label: 'Source', href: 'https://github.com/harinandhreddy0411/RailwayReservationSystem' }],
+    note: 'A console application with file-based storage: there is no GUI, payment or refund step.',
   },
   {
     id: 'novus',
