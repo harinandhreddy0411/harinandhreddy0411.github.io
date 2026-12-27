@@ -658,6 +658,10 @@ mark {
   margin-bottom: 12px;
 }
 
+.project-when {
+  font-style: normal;
+}
+
 .project-kicker span {
   color: var(--accent);
   font-weight: 700;

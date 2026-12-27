@@ -35,6 +35,7 @@ export interface Project {
   highlights: string[];
   stack: string[];
   links: ProjectLink[];
+  when?: string;
   note?: string;
   image?: { src: string; alt: string; url: string; width: number; height: number };
 }
@@ -42,6 +43,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 'alumni',
+    when: 'Aug 2026 – Nov 2026',
     art: 'alumni',
     accent: '#f2b84b',
     kind: 'Full-stack platform',
@@ -69,6 +71,7 @@ export const projects: Project[] = [
   },
   {
     id: 'travel',
+    when: 'Oct 2026 – Nov 2026',
     art: 'travel',
     accent: '#3fc7b6',
     kind: 'AI trip planner',
@@ -80,7 +83,7 @@ export const projects: Project[] = [
       'Rules such as dinner every day, at most two museums a day and stops within about 4 km are validated in code, with up to three retries that list the exact problems.',
       'Routes are drawn on a Leaflet map. Known limits: no opening hours, ratings or prices yet, and a plan takes 20 to 45 seconds.',
     ],
-    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind', 'Gemini', 'Geoapify', 'Leaflet', 'Zod', 'Vercel'],
+    stack: ['Next.js', 'React', 'Gemini', 'Geoapify', 'Leaflet', 'Zod', 'Vercel'],
     links: [
       { label: 'Live demo', href: 'https://travel-companion-seven-gold.vercel.app' },
       { label: 'Source', href: 'https://github.com/harinandhreddy0411/travel-companion' },
@@ -95,6 +98,7 @@ export const projects: Project[] = [
   },
   {
     id: 'scamwall',
+    when: 'Nov 2026',
     art: 'scamwall',
     accent: '#fb923c',
     kind: 'Hybrid AI, consent-first',
@@ -116,6 +120,7 @@ export const projects: Project[] = [
   },
   {
     id: 'speakout',
+    when: 'Nov 2026 – Dec 2026',
     art: 'speakout',
     accent: '#38bdf8',
     kind: 'Voice assistant',
@@ -144,17 +149,18 @@ export const projects: Project[] = [
   },
   {
     id: 'railway',
+    when: 'Mar – May 2026 · rebuilt Dec 2026',
     art: 'railway',
     accent: '#2dd4bf',
     kind: 'Object-oriented design',
     title: 'Railway Reservation System',
     pitch:
-      'A menu-driven Java console app where passengers search trains, pick a seat from a seat map, book and cancel tickets, and admins manage trains. It was built to apply object-oriented design to a real system, and everything it saves survives a restart.',
+      'A Java project I first built from March to May 2026 to learn object-oriented design: UML diagrams plus a console demo that ran on preset data. In December 2026 I rebuilt it into a menu-driven app where passengers search trains, pick a seat from a seat map, book and cancel tickets, and admins manage trains.',
     highlights: [
+      'What changed in December: the demo became an interactive app with file storage, so accounts, trains and tickets survive a restart, plus input validation, salted PBKDF2 password hashing and 61 automated tests. The UML diagrams were redrawn to match the new code.',
       'An abstract Person is the base of Passenger and Admin, so login and contact details are written once. Train composes the tickets booked on it, and each Passenger keeps references to their own tickets.',
       'All business rules sit in one class, RailwaySystem: a seat can be booked once per train per journey date, a ticket can be cancelled only by its owner, once, and before departure, and a train with upcoming bookings cannot be deleted.',
-      'Seat availability is derived from confirmed tickets, so there is one source of truth and a cancellation frees the seat by itself. Each ticket stores the train details as they were at booking time.',
-      'Passwords are stored as salted PBKDF2 hashes, every rule violation is a custom checked exception, and 61 tests run with no extra libraries. Class, sequence and use-case diagrams are in the repository.',
+      'Seat availability is derived from confirmed tickets, so there is one source of truth and a cancellation frees the seat by itself. Each ticket stores the train details as they were at booking time, and every rule violation is a custom checked exception.',
     ],
     stack: ['Java', 'OOP', 'Java Collections', 'java.time', 'UML', 'File storage'],
     links: [{ label: 'Source', href: 'https://github.com/harinandhreddy0411/RailwayReservationSystem' }],
@@ -162,13 +168,15 @@ export const projects: Project[] = [
   },
   {
     id: 'novus',
+    when: 'Jun 2026 – present',
     art: 'novus',
     accent: '#a78bfa',
-    kind: 'Interview practice',
-    title: 'Novus AI Interview Simulator',
+    kind: 'Interview preparation',
+    title: 'FullLoop',
     pitch:
-      'A mock-interview app that asks adaptive questions and scores each answer on what you said, how you said it and how steady you were.',
+      'An interview-preparation platform, first built as the Novus AI Interview Simulator and now being rebuilt as FullLoop. Its mock-interview app asks adaptive questions and scores each answer on what you said, how you said it and how steady you were.',
     highlights: [
+      'Now being extended into a full package: a coding online-assessment simulator that runs code through the Piston API, and a pipeline that generates and verifies a DSA question bank.',
       'Four role banks (software, data, frontend, behavioral) with ten topic-tagged questions each. Every topic is asked once, then the weakest topic is weighted higher.',
       'Scored on correctness (an LLM rubric), communication (pace, filler words, response delay) and composure (a face and timing proxy), shown as a radar plus per-topic bars.',
       'Sessions are saved per user in Supabase with row-level security, and the Gemini key stays server-side in an Edge Function.',
@@ -179,6 +187,7 @@ export const projects: Project[] = [
   },
   {
     id: 'aide',
+    when: 'Oct 2026 – Dec 2026',
     art: 'aide',
     accent: '#f472b6',
     kind: 'Android app',
@@ -197,6 +206,7 @@ export const projects: Project[] = [
   },
   {
     id: 'bot',
+    when: '2026',
     art: 'bot',
     accent: '#7bd88f',
     kind: 'Community tooling',
@@ -214,6 +224,7 @@ export const projects: Project[] = [
   },
   {
     id: 'ctf',
+    when: '2026',
     art: 'ctf',
     accent: '#ff7a6b',
     kind: 'Security',
@@ -248,27 +259,9 @@ export const pullRequests: PullRequest[] = [
     status: 'Merged',
     href: 'https://github.com/kyverno/policies/pull/1496',
   },
-  {
-    repo: 'kyverno/kyverno',
-    number: 16259,
-    title: 'JMESPath crash on a missing key',
-    detail:
-      'A scoped logical-OR evaluator that is recursive for nested expressions, backed by 11 test cases and reworked through three rounds of maintainer review.',
-    status: 'Opened',
-    href: 'https://github.com/kyverno/kyverno/pull/16259',
-  },
-  {
-    repo: 'kyverno/kyverno',
-    number: 16660,
-    title: 'Prometheus workqueue metrics for the background controller',
-    detail: 'Routes the metrics into the exposed registry, with the endpoint output checked locally.',
-    status: 'Opened',
-    href: 'https://github.com/kyverno/kyverno/pull/16660',
-  },
 ];
 
 export const openSourceNotes = [
-  'Proposed stronger mTLS certificate verification in the webhook server. The maintainers asked for a formal Kyverno Design Proposal instead.',
   'Invited by a maintainer to present at a Kyverno community meeting.',
 ];
 
@@ -310,8 +303,8 @@ export const beyondClass = [
 ];
 
 export const skillGroups = [
-  { badge: 'Co', label: 'Languages', items: ['Java', 'Python', 'C++', 'JavaScript', 'TypeScript', 'Go', 'SQL', 'HTML and CSS'] },
-  { badge: 'Fe', label: 'Frontend', items: ['React', 'Next.js', 'Tailwind CSS', 'Vite', 'Leaflet', 'Chart.js'] },
+  { badge: 'Co', label: 'Languages', items: ['Java', 'Python', 'C++', 'JavaScript', 'SQL', 'HTML and CSS'] },
+  { badge: 'Fe', label: 'Frontend', items: ['React', 'Next.js', 'Vite', 'Leaflet', 'Chart.js'] },
   { badge: 'Be', label: 'Backend and data', items: ['Node.js', 'Express', 'FastAPI', 'MySQL', 'SQLite', 'Supabase', 'Firebase', 'REST APIs', 'Zod'] },
   { badge: 'Ai', label: 'AI and ML tooling', items: ['Gemini API', 'Firebase AI Logic', 'Gemini Nano (on-device)', 'TensorFlow.js', 'MediaPipe'] },
   { badge: 'Cl', label: 'Cloud and delivery', items: ['Git and GitHub', 'Docker', 'Linux', 'Vercel', 'Render', 'Firebase Hosting', 'GitHub Pages', 'Kubernetes policy with Kyverno'] },

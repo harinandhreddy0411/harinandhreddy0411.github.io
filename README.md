@@ -8,7 +8,7 @@ Live site: https://harinandhreddy0411.github.io/
 
 - Hero with an animated name
 - About, Projects, Education, Skills and Contact sections
-- Projects: Alumni Mentorship Matcher, Travel Companion, Scamwall, SpeakOut, Railway Reservation System, Novus AI Interview Simulator, Aide, a mentor assignment bot, Android CTF challenges, and, last, my open-source pull requests
+- Projects: Alumni Mentorship Matcher, Travel Companion, Scamwall, SpeakOut, Railway Reservation System, FullLoop (formerly Novus AI Interview Simulator), Aide, a mentor assignment bot, Android CTF challenges, and, last, my open-source pull requests
 - A one-page CV as a PDF download
 
 ## Built with

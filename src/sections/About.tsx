@@ -2,8 +2,8 @@ import { Reveal } from '../components/Reveal';
 
 const stats = [
   { value: '9.01', label: 'CGPA out of 10' },
-  { value: '4', label: 'live demos you can open' },
-  { value: '8', label: 'featured builds below' },
+  { value: '9', label: 'featured builds below' },
+  { value: '208', label: 'automated tests in SpeakOut and the Railway system' },
 ];
 
 export function About() {

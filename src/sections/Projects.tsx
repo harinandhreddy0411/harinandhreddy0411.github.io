@@ -49,6 +49,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
         <div className="project-body">
           <p className="project-kicker">
             <span>{pad(index)}</span> {project.kind}
+            {project.when && <em className="project-when"> · {project.when}</em>}
           </p>
           <h3 className="project-title">{project.title}</h3>
           <p className="project-pitch">{project.pitch}</p>
